@@ -1,12 +1,24 @@
-# React + Vite
+# 📝 Criador de Lista de Tarefas (To-Do List)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este é o meu **primeiro projeto desenvolvido em React**!  
+O objetivo foi criar uma aplicação simples e funcional para gerenciar tarefas do dia a dia, aplicando os conceitos básicos do React como **componentes**, **props**, **estado (useState)** e **eventos**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Funcionalidades
 
-## Expanding the ESLint configuration
+- ➕ Adicionar novas tarefas  
+- ✅ Marcar tarefas como concluídas  
+- ❌ Remover tarefas da lista  
+- 💾 Armazenamento das tarefas no estado do componente  
+- 🧩 Interface simples e intuitiva  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Tecnologias utilizadas
+
+- **React** (Create React App ou Vite)  
+- **JavaScript (ES6+)**  
+- **HTML5 / CSS3**  
+
+---
